@@ -41,3 +41,9 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Diagnostic screenshots and XML dumps
+screen*.png
+window_dump*.xml
+AGENTS.md
+CLAUDE.md
